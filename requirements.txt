@@ -1,0 +1,15 @@
+numpy
+pandas
+matplotlib
+seaborn
+openpyxl
+scikit-learn
+xgboost
+optuna
+tqdm
+torch
+transformers
+datasets
+peft
+gensim
+accelerate

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite it as below."
+title: "Optimización de Large Language Models para la realización de tareas"
+authors:
+  - family-names: "Serrano Alzamora"
+    given-names: "Daniel"
+date-released: 2025-07-23
+repository-code: "https://github.com/Daniseralz/TFG-LLM-LoRA"
+url: "https://hdl.handle.net/10045/159031"
+license: MIT
+keywords: [large language models, LoRA, PEFT, machine learning]
+preferred-citation:
+  type: thesis
+  thesis-type: "Bachelor's thesis"
+  title: "Optimización de Large Language Models para la realización de tareas"
+  authors:
+    - family-names: "Serrano Alzamora"
+      given-names: "Daniel"
+  year: 2025
+  institution:
+    name: "Universidad de Alicante"
+  url: "https://hdl.handle.net/10045/159031"
